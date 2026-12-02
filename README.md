@@ -21,4 +21,4 @@ Flutter (iOS + Android) on **AppAmbit** — Database, Cloud Code, Push, Analytic
 2. `android/app/google-services.json` is in place (git-ignored).
 3. `flutter pub get` · `flutter run`
 
-Branches: `main` = the Flutter scaffold, untouched · `dev` = all the work.
+Branches: `main` = the Flutter scaffold, untouched · `develop` = all the work.

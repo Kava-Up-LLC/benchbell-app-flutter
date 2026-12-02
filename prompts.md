@@ -32,8 +32,8 @@ Record the terminal while the prompt is pasted (1 s still before, paste, Enter, 
 ```text
 Build Benchbell, a repair-shop ticket app for iPhone and Android, on AppAmbit, from start to finish.
 Use the AppAmbit MCP (call get-started-tool first) with the apps "Benchbell - App - iOS" and
-"Benchbell - App - Android". Follow AGENTS.md, docs/tech/benchbell/tech_benchbell.md,
-docs/tech/benchbell/hus_benchbell.md, DESIGN.md and the screens in design/screens/ (open them).
+"Benchbell - App - Android". Follow AGENTS.md, DESIGN.md and the screens in design/screens/
+(open them).
 
 The idea: a repair shop logs a job (Maria, iPhone 13, broken screen) and hands the customer a
 ticket with a code and a QR. The shop moves it Received → In progress → Ready → Picked up with one
@@ -89,5 +89,5 @@ picked up after 3 days, one reminder. No login.
   other way round (Android shop, iPhone customer, follow by QR). Trigger the test crash on each
   phone and check it shows up in Diagnostics.
 
-End with a table "What the agent did": AppAmbit | Benchbell app, with counts. Commit on dev.
+End with a table "What the agent did": AppAmbit | Benchbell app, with counts. Commit on develop.
 ```
