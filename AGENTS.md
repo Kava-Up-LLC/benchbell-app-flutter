@@ -76,3 +76,9 @@ Take the SDK knowledge and the patterns, not their features.
 
 End with a short table: **What the agent did** — one column for **AppAmbit**, one for **the Benchbell app** — in plain
 words, with counts (tables, functions, screens, tests, pushes). It goes on screen in the video.
+
+## Documento activo
+
+- Documento: `docs/tech/benchbell/tech_benchbell.md` (HUs y board en `docs/tech/benchbell/hus_benchbell.md`)
+- Objetivo: Benchbell, el taller marca Ready y el cliente recibe el aviso sin llamar.
+- Fase actual: Fase 3 — Ejecución de HUs (todas en `💻 In progress`, esperando validación del usuario).
