@@ -53,6 +53,13 @@ failed instead of holding the shop's tap.
 - **A repeated create is safe.** `jobs create` sent twice with the same `job_id` returned the same job and code.
 - **A repeated step is safe.** `advance` from `received` sent twice: the second answered the job as it is now
   (`moved: false`).
-- **The schedule trigger did not fire.** A test function on a 5-minute schedule showed `last_run_at: null` and no
-  invocations after its first slot. The reminder therefore also runs from the lazy check in `jobs list` and
-  `follow list` (spec §4.1); `check_reminders` claimed a 2-minute-old Ready job once (`reminded: 1`).
+- **The schedule trigger did not fire.** A test function on a 5-minute schedule kept `last_run_at: null` and
+  `next_run_at: 16:55` for 20 minutes (four missed slots); its trigger was then removed. The reminder therefore
+  also runs from the lazy check in `jobs list` and `follow list` (spec §4.1). On the emulators the shop's 5 s
+  poll claimed it 2 min 3 s after Ready, and it reached the Android phone.
+- **Real push, both directions of the relay.** Shop on the iOS simulator, customer on the Android emulator:
+  `advance` (iOS app) → `notify` (Android app) answered `notified: 1` in 559 ms and the notification showed on the
+  phone. Tapping it opened My repairs with that job.
+- **A push can count as failed and still arrive.** The reminder's `notify` answered `failed: 1` ("push failed
+  timeout", 10.3 s), yet the reminder showed on the phone. AppAmbit sometimes answers the push call after our
+  10 s limit. So `failed` means "not confirmed", not "not delivered".

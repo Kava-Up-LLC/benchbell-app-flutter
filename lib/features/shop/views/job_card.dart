@@ -29,7 +29,7 @@ class JobCard extends StatelessWidget {
 
   String get _timeLine => switch (job.status) {
     JobStatus.received => TimeFormat.day(job.createdAt),
-    JobStatus.inProgress => 'Since ${TimeFormat.day(job.startedAt ?? job.createdAt)}',
+    JobStatus.inProgress => 'Since ${TimeFormat.short(job.startedAt ?? job.createdAt)}',
     JobStatus.ready => TimeFormat.readySince(job.readyAt ?? job.createdAt),
     JobStatus.pickedUp => 'Picked up ${TimeFormat.day(job.pickedUpAt ?? job.createdAt)}',
   };

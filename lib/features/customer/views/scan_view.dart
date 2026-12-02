@@ -125,7 +125,7 @@ class _CameraProblem extends StatelessWidget {
             const SizedBox(height: 12),
             Text(
               denied
-                  ? 'Benchbell can’t use the camera. Allow it in Settings › Benchbell › Camera.'
+                  ? 'Benchbell can’t use the camera. Allow the camera for Benchbell in your phone’s Settings.'
                   : 'The camera isn’t available on this phone.',
               key: const Key('camera_problem'),
               textAlign: TextAlign.center,
