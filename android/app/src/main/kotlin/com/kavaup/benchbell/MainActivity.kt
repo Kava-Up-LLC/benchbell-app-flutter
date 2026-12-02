@@ -1,4 +1,4 @@
-package com.example.benchbell_app
+package com.kavaup.benchbell
 
 import io.flutter.embedding.android.FlutterActivity
 
